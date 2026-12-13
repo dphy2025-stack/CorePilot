@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CorePilot News</title>
+  <link rel="icon" href="corePilot_Logo.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="corePilot_Logo.ico" alt="CorePilot logo" /><span>CorePilot</span></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="news.html">News</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <p class="eyebrow">News</p>
+      <h1>Latest CorePilot news.</h1>
+      <p class="subtitle">
+        Follow the official CorePilot Telegram channel to get the latest news, release updates, download links, and development announcements.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary telegram-link" href="https://t.me/Core_Pilot">Open Telegram Channel</a>
+        <a class="btn secondary telegram-link" data-track-download href="https://t.me/Core_Pilot">Download CorePilot from Telegram</a>
+      </div>
+    </section>
+
+    <section class="section compact-section">
+      <div class="news-panel">
+        <img src="corePilot_Logo.ico" alt="CorePilot logo" />
+        <div>
+          <p class="eyebrow">Official Channel</p>
+          <h2>t.me/Core_Pilot</h2>
+          <p>
+            The newest CorePilot announcements will be shared on the Telegram channel first. Join the channel to follow updates and download CorePilot from Telegram.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><strong>CorePilot</strong><p>Private. Intelligent. Offline.</p></div>
+    <span>Copyright &copy; 2026 CorePilot. All rights reserved.</span>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
